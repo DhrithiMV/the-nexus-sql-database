@@ -1,9 +1,7 @@
 # The Nexus — College Placement ERP Database Schema
 
 Relational PostgreSQL and Supabase database architecture powering **The Nexus**, a working college placement ERP platform with Role-Based Access Control (RBAC). Built through the **8-stage RADIX program**, the system transforms 163 defined company parameters into a normalized 100+ table schema populated with ~100 recruiting companies to support structured querying and Exploratory Data Analysis (EDA).
-
 ---
-
 ## Database Architecture & Highlights
 
 * **100+ Table Relational Normalization:** Decomposed **163 company parameters** into a normalized PostgreSQL schema to eliminate data redundancy, enforce referential integrity via primary/foreign key constraints, and prevent update anomalies.
@@ -12,7 +10,6 @@ Relational PostgreSQL and Supabase database architecture powering **The Nexus**,
 * **Production-Grade SQL Definitions:** Includes complete DDL statements (`CREATE TABLE`, constraints, indexes, functions, and security policies) exported directly from Supabase PostgreSQL.
 
 ---
-
 ## Engineering Lifecycle (8-Stage RADIX Program)
 
 This database forms the core persistence layer developed across the eight stages of the RADIX engineering workflow:
@@ -26,7 +23,6 @@ This database forms the core persistence layer developed across the eight stages
 7. **Vector Databases:** Paired relational storage with vector indexing for semantic retrieval capabilities.
 8. **Enterprise System Architecture:** Integrated the database into a full-stack placement ERP with RBAC governance.
 ---
-
 ## Repository Structure
 
 ```text
